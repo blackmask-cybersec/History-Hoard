@@ -80,31 +80,23 @@ img {
   padding: 1vh 3vh 1vh 3vh;
   box-shadow: 1vh 1vh 2vh -1.5vh #7b7b7b;
   color: #000000;
+  font-family: "Inconsolota";
+  border-radius: 0.3vw;
 }
 .flexitem:nth-child(-n + 10) {
   animation: ea 1s;
 }
+.visit-title {
+  font-weight: bold;
+  margin-bottom: 1vh;
+}
 .field {
   color: rgb(45, 164, 214);
 }
-details {
-  font-family: "Inconsolota";
-  border-radius: 0.3vw;
-  transition: ease-out 0.5s;
-}
-details summary {
-  cursor: pointer;
-  display: block;
-  transition: ease-out 0.5s;
-}
-details[open] {
-  transition: ease-out 0.5s;
-}
-details[open] summary {
-  margin-bottom: 2vh;
-  cursor: pointer;
-  font-weight: bold;
-  transition: ease-out 0.5s;
+.lazy-sentinel {
+  width: 100%;
+  height: 1px;
+  margin-bottom: 3vh;
 }
 @keyframes ea {
   from {
